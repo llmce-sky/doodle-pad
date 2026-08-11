@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doodle Pad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="canvas"></canvas>
+
+<div id="panel">
+  <button id="toggleUI" title="Hide controls">✕</button>
+
+  <div class="row">
+    <label for="symmetry">Symmetry</label>
+    <input type="range" id="symmetry" min="1" max="12" step="1" value="6">
+    <span id="symmetryVal">6</span>
+  </div>
+
+  <div class="row">
+    <label for="brush">Brush size</label>
+    <input type="range" id="brush" min="1" max="20" step="1" value="4">
+    <span id="brushVal">4</span>
+  </div>
+
+  <div class="row">
+    <label for="fade">Trail fade</label>
+    <input type="range" id="fade" min="1" max="20" step="1" value="6">
+    <span id="fadeVal">6</span>
+  </div>
+
+  <div class="row buttons">
+    <button id="darkToggle">🌙 Dark</button>
+    <button id="clear">Clear</button>
+    <button id="save">Save PNG</button>
+  </div>
+</div>
+
+<button id="showUI" title="Show controls">☰</button>
+
+<script src="script.js"></script>
+</body>
+</html>
